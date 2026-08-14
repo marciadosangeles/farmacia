@@ -9,7 +9,7 @@ Este repositório funciona como um catálogo de soluções desenvolvidas com imp
 Desenvolver e compartilhar projetos que possam ser reproduzidos, adaptados e aprimorados por estudantes, pesquisadores, profissionais da saúde, makers e pela comunidade.
 
 # Projetos
-Projeto	Descrição	Status
+Projeto	Descrição	Status  
 💊 Organizador de medicamentos	Dispositivo modular para organização de medicamentos	🟡 Em desenvolvimento  
 ⏰ Lembrete de medicamentos	Sistema para auxiliar na lembrança dos horários de uso	⚪ Planejado  
 🖨️ Dispenser de medicamentos	Protótipo para organização e dispensação programada	⚪ Planejado  
